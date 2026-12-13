@@ -13,6 +13,14 @@
 >
 > AsteroidOS 2.2 (Qt6) users can continue pulling normally.
 
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+
+This is Norulab's contribution fork of the [AsteroidOS community watch-face gallery](https://github.com/AsteroidOS/unofficial-watchfaces). Papier was [integrated into the gallery](https://github.com/AsteroidOS/unofficial-watchfaces/pull/270). For stable AsteroidOS 2.0 and 2.1, follow the [Norulab Qt5 package guide](https://norulab.com/en/watch-faces/#papier-asteroidos-qt5) and the compatibility warning above. Physical watch testing remains to be done.
+
+[Explore Norulab's Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+
+---
+
 This repository tries to keep track of AsteroidOS unofficial watchfaces.
 Watchface creation in QtQuick is really easy!
 You can learn how to make your own by following the [Watchface Creation](https://asteroidos.org/wiki/watchfaces-creation/) Guide.
