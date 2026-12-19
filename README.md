@@ -17,6 +17,10 @@
 
 This is Norulab's contribution fork of the [AsteroidOS community watch-face gallery](https://github.com/AsteroidOS/unofficial-watchfaces). Papier was [integrated into the gallery](https://github.com/AsteroidOS/unofficial-watchfaces/pull/270). For stable AsteroidOS 2.0 and 2.1, follow the [Norulab Qt5 package guide](https://norulab.com/en/watch-faces/#papier-asteroidos-qt5) and the compatibility warning above. Physical watch testing remains to be done.
 
+On AsteroidOS 2.0 or 2.1, the [opkg instructions for Qt5](https://norulab.com/en/watch-faces/#papier-asteroidos-opkg) let you install Papier directly from a connected watch.
+
+On a round Wear OS watch, [preview the four palettes of the paid Papier edition](https://norulab.com/en/watch-faces/papier-wear-os/).
+
 [Explore Norulab's Garmin watch faces](https://norulab.com/garmin-watch-faces/).
 
 ---
