@@ -1,4 +1,4 @@
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="140" alt="Norulab" /></a>
+<a href="https://norulab.com/en/watch-faces/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="140" alt="Norulab" /></a>
 
 # Norulab watch faces for AsteroidOS
 
