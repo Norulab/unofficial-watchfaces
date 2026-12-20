@@ -1,29 +1,39 @@
-> [!WARNING]
-> **Qt5 (AsteroidOS 2.1, 2.0 and below) users read this first.** As of June 2026 this repository has been refactored for Qt6 and the watchfaces here will no longer work correctly on AsteroidOS 2.1 and below (Qt5).
->
-> If you are on AsteroidOS 2.1 (i.e. not actively working on the Qt6 migration), do not pull the latest changes. Clone the last Qt5-compatible state instead:
->
-> ```bash
-> git clone https://github.com/AsteroidOS/unofficial-watchfaces && \
-> cd unofficial-watchfaces && \
-> git reset --hard 2c605dc
-> ```
->
-> If you already have a local clone, run `git reset --hard d493587` inside it instead of pulling.
->
-> AsteroidOS 2.2 (Qt6) users can continue pulling normally.
+<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="140" alt="Norulab" /></a>
 
-<a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="160" alt="Norulab" /></a>
+# Papier for AsteroidOS
 
-This is Norulab's contribution fork of the [AsteroidOS community watch-face gallery](https://github.com/AsteroidOS/unofficial-watchfaces). Papier was [integrated into the gallery](https://github.com/AsteroidOS/unofficial-watchfaces/pull/270). For stable AsteroidOS 2.0 and 2.1, follow the [Norulab Qt5 package guide](https://norulab.com/en/watch-faces/#papier-asteroidos-qt5) and the compatibility warning above. Physical watch testing remains to be done.
+<a href="https://norulab.com/en/watch-faces/#papier-asteroidos"><img src="https://norulab.com/assets/portfolio/papier-asteroidos.webp" width="180" alt="Papier with large serif numerals on a cream dial and a red rule" /></a>
 
-On AsteroidOS 2.0 or 2.1, the [opkg instructions for Qt5](https://norulab.com/en/watch-faces/#papier-asteroidos-opkg) let you install Papier directly from a connected watch.
+Papier follows your watch’s 12- or 24-hour setting and switches to a black background in ambient mode. Both AsteroidOS versions below are free. You can install Papier without cloning a repository.
 
-On a round Wear OS watch, [preview the four palettes of the paid Papier edition](https://norulab.com/en/watch-faces/papier-wear-os/).
+## AsteroidOS 2.2 with the built-in gallery
 
-[Explore Norulab's Garmin watch faces](https://norulab.com/garmin-watch-faces/).
+1. Connect the watch to the internet and open **Settings → Watchface**.
+2. Scroll down to **Get more** or **Update**. Select the cream dial shown above.
+3. Keep it selected while it downloads. The active face is called `norulab-papier`.
+
+[Papier in the community gallery](https://github.com/AsteroidOS/unofficial-watchfaces/tree/master/norulab-papier) · [Norulab’s contribution](https://github.com/AsteroidOS/unofficial-watchfaces/pull/270)
+
+## AsteroidOS 2.0 and 2.1 with Qt 5
+
+On a connected watch, run this command in the watch terminal or over SSH, then reopen **Settings → Watchface** and select Papier.
+
+```sh
+opkg install https://norulab.com/assets/portfolio/norulab-papier_1.0.2-r1_all.ipk
+```
+
+[Download the Qt 5 package](https://norulab.com/assets/portfolio/norulab-papier_1.0.2-r1_all.ipk) · [Installation guide](https://norulab.com/en/watch-faces/#papier-asteroidos-qt5) · [Add the Norulab opkg feed](https://norulab.com/en/watch-faces/#papier-asteroidos-opkg)
+
+The Qt 5 package was tested on emulator images. The Qt 6 gallery files were checked in a desktop renderer. Physical watch testing is still pending.
+
+## Other watches
+
+[Papier for Garmin](https://norulab.com/garmin-watch-faces/papier/) · [Preview the four palettes of the paid Wear OS edition](https://norulab.com/en/watch-faces/papier-wear-os/) · [Explore Norulab's Garmin watch faces](https://norulab.com/garmin-watch-faces/)
 
 ---
+
+> [!WARNING]
+> The gallery development instructions below target Qt 6. For older watches, keep your current checkout intact and consult the [upstream compatibility notes](https://github.com/AsteroidOS/unofficial-watchfaces#readme). The separate Qt 5 package above is for Papier on 2.0 and 2.1.
 
 This repository tries to keep track of AsteroidOS unofficial watchfaces.
 Watchface creation in QtQuick is really easy!
