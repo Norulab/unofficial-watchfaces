@@ -1,12 +1,27 @@
 <a href="https://norulab.com/"><img src="https://norulab.com/assets/portfolio/norulab-studio.png" width="140" alt="Norulab" /></a>
 
-# Papier for AsteroidOS
+# Norulab watch faces for AsteroidOS
+
+## Atelier · 15 free designs
+
+[![Atelier watch faces by Norulab](https://norulab.com/assets/portfolio/norulab-atelier-15.webp)](https://norulab.com/en/watch-faces/#atelier-asteroidos)
+
+| Watch software | Download |
+| --- | --- |
+| AsteroidOS 2.2 · Qt 6 | [Choose one design](https://norulab.com/en/watch-faces/#atelier-asteroidos) or [get all 15 in a ZIP](https://github.com/Norulab/unofficial-watchfaces/releases/tag/norulab-asteroidos-v1.0.0) |
+| AsteroidOS 2.0 or 2.1 · Qt 5 | [Install or remove all 15 with one IPK](https://norulab.com/en/watch-faces/#atelier-asteroidos-qt5) |
+
+The Qt 5 preview passed six desktop rendering checks per design. Package installation and physical watch testing are still pending. If you have manually installed faces with the same names, back them up first.
+
+[Ask Norulab about a custom design or licensing](https://norulab.com/en/watch-faces/#watch-face-licensing)
+
+## Papier for AsteroidOS
 
 <a href="https://norulab.com/en/watch-faces/#papier-asteroidos"><img src="https://norulab.com/assets/portfolio/papier-asteroidos.webp" width="180" alt="Papier with large serif numerals on a cream dial and a red rule" /></a>
 
 Papier follows your watch’s 12- or 24-hour setting and switches to a black background in ambient mode. Both AsteroidOS versions below are free. You can install Papier without cloning a repository.
 
-## AsteroidOS 2.2 with the built-in gallery
+### AsteroidOS 2.2 with the built-in gallery
 
 1. Connect the watch to the internet and open **Settings → Watchface**.
 2. Scroll down to **Get more** or **Update**. Select the cream dial shown above.
@@ -14,7 +29,7 @@ Papier follows your watch’s 12- or 24-hour setting and switches to a black bac
 
 [Papier in the community gallery](https://github.com/AsteroidOS/unofficial-watchfaces/tree/master/norulab-papier) · [Norulab’s contribution](https://github.com/AsteroidOS/unofficial-watchfaces/pull/270)
 
-## AsteroidOS 2.0 and 2.1 with Qt 5
+### AsteroidOS 2.0 and 2.1 with Qt 5
 
 On a connected watch, run this command in the watch terminal or over SSH, then reopen **Settings → Watchface** and select Papier.
 
@@ -33,7 +48,7 @@ The Qt 5 package was tested on emulator images. The Qt 6 gallery files were chec
 ---
 
 > [!WARNING]
-> The gallery development instructions below target Qt 6. For older watches, keep your current checkout intact and consult the [upstream compatibility notes](https://github.com/AsteroidOS/unofficial-watchfaces#readme). The separate Qt 5 package above is for Papier on 2.0 and 2.1.
+> The gallery development instructions below target Qt 6. For older watches, keep your current checkout intact and consult the [upstream compatibility notes](https://github.com/AsteroidOS/unofficial-watchfaces#readme). The separate Qt 5 packages above target AsteroidOS 2.0 and 2.1.
 
 This repository tries to keep track of AsteroidOS unofficial watchfaces.
 Watchface creation in QtQuick is really easy!
